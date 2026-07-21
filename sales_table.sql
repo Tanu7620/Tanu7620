@@ -6,3 +6,5 @@ CREATE TABLE IF NOT EXISTS demo_dataset.customer
     salary FLOAT64,
     created_at TIMESTAMP
 );
+
+xsxasx
